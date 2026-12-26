@@ -23,13 +23,17 @@ Digital IC design engineer. I design RTL for AI accelerators and networking chip
 | [sparse-gcn-accelerator](https://github.com/inQuitiVe/sparse-gcn-accelerator) | Works only on the non-zero features of a graph: 91% fewer multiplications for features times weights |
 | [ECE284-Final-VLSI-Scream](https://github.com/inQuitiVe/ECE284-Final-VLSI-Scream) | Systolic array that switches precision and dataflow: up to 5.5× the useful work per cycle |
 | [Full-Stack-Accelerator-Optimization](https://github.com/inQuitiVe/Full-Stack-Accelerator-Optimization) | Takes one parameter set to accuracy, area, timing and power. 41 builds of one core span 0.086 to 0.393 mm² |
+| [riscv-soc-rtl2gds](https://github.com/inQuitiVe/riscv-soc-rtl2gds) | RISC-V chip from RTL to finished layout, with open tools only. Measures what each choice costs: 8 I/O pads instead of 32 save 22.7% of the area |
+| [fast-fir-explorer](https://github.com/inQuitiVe/fast-fir-explorer) | Searches 84,599 circuits for the filter that needs the least energy: 17% to 68% less than the direct form |
 | [cim-playground](https://github.com/inQuitiVe/cim-playground) | Finds the bottleneck of a compute-in-memory accelerator without a mapping search, [live in the browser](https://inquitive.github.io/cim-playground/) |
 | [floatsd4-yolo](https://github.com/inQuitiVe/floatsd4-yolo) | Object detection with 4-bit weights: 7.3× smaller, 91% fewer multiplications |
 | [Viterbi_Decoder](https://github.com/inQuitiVe/Viterbi_Decoder) | Repairs a noisy bit stream at one decoded bit per cycle |
 | [voice-controlled-fpga-game](https://github.com/inQuitiVe/voice-controlled-fpga-game) | Game played by voice: real-time pitch detection with one multiplier, and no frame buffer |
 | [force-directed-macro-placer](https://github.com/inQuitiVe/force-directed-macro-placer) | Shortens the wires of a chip by up to 8.3% by turning its large blocks |
+| [rtl-interview-practice](https://github.com/inQuitiVe/rtl-interview-practice) | App that rehearses a whole RTL interview: 29 problems, with hidden testbenches that catch all 221 planted bugs |
 | [MAML-PowerNet](https://github.com/inQuitiVe/MAML-PowerNet) | Predicts the supply voltage drop on chips it has never seen, with an error of 13% of the mean drop |
 | [ECE228_PINN](https://github.com/inQuitiVe/ECE228_PINN) | Learns a fluid flow without flow data. Its optimizer runs on the GPU, 1.23× faster than on the CPU |
+| [ECE-253](https://github.com/YuShuRChen/ECE-253) | Six ways to clean up phone video before a detector looks for a small, fast ball, compared with the detector held fixed. A cleaner picture is not always easier to detect |
 
 ## Background
 
