@@ -14,7 +14,7 @@ Digital IC design engineer. I design RTL for AI accelerators and networking chip
 |---|---|---|
 | [**EEGDeep**](https://inquitive.github.io/assets/docs/eegdeep-biocas2026.pdf) classifies brain signals in real time for brain-computer interfaces | TSMC 90 nm, taped out and measured | 4.15 mW at 95.83% accuracy, 6.9× the normalized energy efficiency of prior work (TBioCAS 2022). First-author paper at IEEE BioCAS 2026 |
 | [**Sparse GCN accelerator**](https://inquitive.github.io/assets/docs/gcn-accelerator-report.pdf) runs graph neural networks and skips the empty rows of the data | TSMC 0.18 µm, taped out | 100 MHz and 23.9 mW, post-layout |
-| [**Dual-core attention accelerator**](https://inquitive.github.io/portfolio.html) computes the attention step of Transformer models on two cores with separate clocks | TSMC 65 nm, placed and routed | 1.0 GHz and 833 MHz, 0.31 mm², 54 mW |
+| [**Dual-core attention accelerator**](https://inquitive.github.io/portfolio.html) computes the attention step of Transformer models on two cores with separate clocks | TSMC 65 nm, placed and routed | 1.0 GHz and 833 MHz, 0.30 mm², 52.6 mW |
 
 ## Projects
 
