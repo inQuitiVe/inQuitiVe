@@ -2,7 +2,7 @@
 
 Digital IC design engineer. I design RTL for AI accelerators and networking chips, from architecture to measured silicon, with two ASIC tape-outs.
 
-**[Website](https://inquitive.github.io/)** · **[Résumé](https://inquitive.github.io/assets/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/chi-han-chiu/)** · **[Google Scholar](https://scholar.google.com/citations?user=0iCXfjAAAAAJ&hl=en)**
+**[<img src="icons/website.svg" height="16" align="absmiddle" alt="">Website](https://inquitive.github.io/)** · **[<img src="icons/resume.svg" height="16" align="absmiddle" alt="">Résumé](https://inquitive.github.io/assets/resume.pdf)** · **[<img src="icons/linkedin.svg" height="16" align="absmiddle" alt="">LinkedIn](https://www.linkedin.com/in/chi-han-chiu/)** · **[<img src="icons/scholar.svg" height="16" align="absmiddle" alt="">Google Scholar](https://scholar.google.com/citations?user=0iCXfjAAAAAJ&hl=en)**
 
 [![A walk through my website: open a project, follow its line from stop to stop, then jump to one design stage and see the projects there](https://raw.githubusercontent.com/inQuitiVe/inQuitiVe.github.io/main/media/site-tour.webp)](https://inquitive.github.io/)
 
